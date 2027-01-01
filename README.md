@@ -1,4 +1,4 @@
-# Sales Analytics Dashboard
+# InsightBoard
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
 ![SQL](https://img.shields.io/badge/SQL-SQLite-orange)
